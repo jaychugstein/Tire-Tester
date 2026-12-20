@@ -6,11 +6,14 @@ A tire with a face, a rev counter and a ramp. Pick your tire, set the pressure,
 tip the ramp, rev him up and let go at the right moment — then see how far he
 bounces, rolls and flies.
 
+By **Jay Chugstein** (jaychugstein) · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
 
-By **jaychugstein** · MIT License · Arduboy FX / FX-C (uses the FX flash chip).
+## Get it
 
-**Play it in your browser:** https://jaychugstein.github.io/Tire-Tester/ (works on phones too)
-
+- **In your browser:** [play it now](https://jaychugstein.github.io/Tire-Tester/) (works on phones too)
+- **On your Arduboy FX or FX-C:** get the `.arduboy` file from [Releases](https://github.com/jaychugstein/Tire-Tester/releases/latest)
+- **On your POOM:** [install it from this page](https://jaychugstein.github.io/POOM-Apps/#arduboy)
+- **All 15 of my games at once:** [The Jay Chugstein Collection](https://github.com/jaychugstein/Arduboy-Collection)
 
 ![](images/screenshot1.png) ![](images/screenshot2.png)
 
@@ -99,7 +102,21 @@ python3 fxpack.py      # writes TireTester/fxdata/fxdata.bin and TireTester/fxda
 [Ardens](https://github.com/tiberiusbrown/Ardens) emulator (MIT, by Peter Brown).
 It's served by GitHub Pages from the `docs` folder.
 
+## Credits
+
+Made by Jay Chugstein (jaychugstein). I didn't make the parts below. These people did, and I'm grateful to every one of them.
+
+| What | Who | Licence |
+| --- | --- | --- |
+| [Arduboy2](https://github.com/MLXXXp/Arduboy2), including its small letters | Scott Allen, from the [Arduboy library](https://github.com/Arduboy/Arduboy) by Kevin Bates and others | BSD-3-Clause |
+| [ArduboyFX](https://github.com/MrBlinky/ArduboyFX) | Mr.Blinky | CC0 |
+| [ArduboyTones](https://github.com/MLXXXp/ArduboyTones) | Scott Allen | MIT |
+| [Arduino AVR core](https://github.com/arduino/ArduinoCore-avr) | Arduino and its contributors | LGPL-2.1 |
+| [Ardens](https://github.com/tiberiusbrown/Ardens), the emulator that runs the browser version | Peter Brown | [MIT](docs/ARDENS_LICENSE.txt) |
+| [Inter](https://github.com/rsms/inter) lettering | Rasmus Andersson | SIL Open Font License |
+
+The [Arduboy](https://www.arduboy.com) was created by Kevin Bates. This is a fan-made game. It isn't made, approved or supported by Arduboy.
+
 ## License
 
-MIT — see [LICENSE](LICENSE). Uses the Arduboy2 (BSD 3-Clause), ArduboyFX (CC0) and
-ArduboyTones (BSD 3-Clause) libraries; `TireTester/font.h` is the Arduboy2 font.
+MIT. See [LICENSE](LICENSE).
